@@ -1,0 +1,6 @@
+atomics 1 lights 0 cameras 0
+atomic 0: verts 334 tris 288 morphs 1 texsets 0 flags 70 materials 2
+  sphere 0.000 0.000 0.000 r 35.391
+  trisum c81c51f4
+  mat 0: rgba 255 0 0 255 tex -
+  mat 1: rgba 255 255 255 255 tex -

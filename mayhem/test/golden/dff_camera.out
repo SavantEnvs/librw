@@ -1,0 +1,52 @@
+atomics 11 lights 0 cameras 0
+atomic 0: verts 116 tris 128 morphs 1 texsets 1 flags 34 materials 1
+  sphere -0.011 -0.063 0.801 r 0.929
+  trisum e464fe24
+  mat 0: rgba 255 255 255 255 tex shinleg
+atomic 1: verts 107 tris 107 morphs 1 texsets 1 flags 34 materials 2
+  sphere 0.125 -0.047 0.571 r 0.846
+  trisum c816c337
+  mat 0: rgba 255 255 255 255 tex shinleg
+  mat 1: rgba 255 255 255 255 tex shinbody
+atomic 2: verts 38 tris 48 morphs 1 texsets 1 flags 34 materials 1
+  sphere 0.000 -0.000 -0.402 r 0.480
+  trisum 13ca7ac9
+  mat 0: rgba 255 255 255 255 tex shinface
+atomic 3: verts 64 tris 63 morphs 1 texsets 1 flags 34 materials 1
+  sphere 0.000 0.605 -0.000 r 0.783
+  trisum 43a3721b
+  mat 0: rgba 255 255 255 255 tex shinarm
+atomic 4: verts 82 tris 78 morphs 1 texsets 1 flags 34 materials 2
+  sphere 0.000 0.378 -0.032 r 0.638
+  trisum 3febf5f2
+  mat 0: rgba 255 255 255 255 tex shinbody
+  mat 1: rgba 255 255 255 255 tex shinarm
+atomic 5: verts 64 tris 63 morphs 1 texsets 1 flags 34 materials 1
+  sphere 0.000 -0.605 -0.000 r 0.783
+  trisum 80ddac77
+  mat 0: rgba 255 255 255 255 tex shinarm
+atomic 6: verts 82 tris 78 morphs 1 texsets 1 flags 34 materials 2
+  sphere 0.000 -0.378 -0.032 r 0.638
+  trisum a73ae9aa
+  mat 0: rgba 255 255 255 255 tex shinbody
+  mat 1: rgba 255 255 255 255 tex shinarm
+atomic 7: verts 120 tris 113 morphs 1 texsets 1 flags 34 materials 3
+  sphere -0.071 -0.068 -0.575 r 0.923
+  trisum 92054ee0
+  mat 0: rgba 255 255 255 255 tex shinbody
+  mat 1: rgba 255 255 255 255 tex shinarm
+  mat 2: rgba 255 255 255 255 tex shinface
+atomic 8: verts 134 tris 140 morphs 1 texsets 1 flags 34 materials 1
+  sphere -0.000 0.084 0.781 r 0.944
+  trisum 580919b4
+  mat 0: rgba 255 255 255 255 tex shinleg
+atomic 9: verts 99 tris 81 morphs 1 texsets 1 flags 34 materials 2
+  sphere 0.138 0.035 0.451 r 0.778
+  trisum 3e3d81db
+  mat 0: rgba 255 255 255 255 tex shinleg
+  mat 1: rgba 255 255 255 255 tex shinbody
+atomic 10: verts 104 tris 90 morphs 1 texsets 1 flags 34 materials 2
+  sphere -0.044 -0.000 0.085 r 0.585
+  trisum 2ca72792
+  mat 0: rgba 255 255 255 255 tex shinleg
+  mat 1: rgba 255 255 255 255 tex shinbody

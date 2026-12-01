@@ -1,0 +1,11 @@
+project: savantenvs/librw
+target: tga
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tga/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_tga
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/librw
+target: txd
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/txd/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_txd
+    libfuzzer: true
+    timeout: 5

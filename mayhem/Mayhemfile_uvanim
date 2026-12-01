@@ -1,0 +1,11 @@
+project: savantenvs/librw
+target: uvanim
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uvanim/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_uvanim
+    libfuzzer: true
+    timeout: 5
